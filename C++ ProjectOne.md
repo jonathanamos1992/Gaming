@@ -88,34 +88,64 @@ Low level = Assembly
 
 <img width="1822" height="983" alt="image" src="https://github.com/user-attachments/assets/4cde491a-c5e1-422e-98e8-c04e7f76decd" />
 
+<img width="905" height="916" alt="image" src="https://github.com/user-attachments/assets/c6587224-0304-4f37-94d5-8b9781cc4dc7" />
 
+<img width="933" height="807" alt="image" src="https://github.com/user-attachments/assets/1835ee23-a07a-4b59-b02d-c0679255fd63" />
 
+<img width="582" height="68" alt="image" src="https://github.com/user-attachments/assets/1334d46f-c9d3-40c5-8b2d-1b548a430185" />
 
+<img width="894" height="1217" alt="image" src="https://github.com/user-attachments/assets/54f91f6a-8e7f-40cc-a7d5-f775067a5de7" />
 
+<img width="936" height="423" alt="image" src="https://github.com/user-attachments/assets/799236ad-e1d7-49bf-8faf-a3c5b2c52b99" />
 
+<img width="859" height="501" alt="image" src="https://github.com/user-attachments/assets/d955247c-dc43-49c6-b514-f3b98dea4545" />
 
+### Main is an Int Type because it is called by the system and returns 0 as a way of error-checking
 
+<img width="1833" height="1025" alt="image" src="https://github.com/user-attachments/assets/2a405568-2f21-4d60-8238-a09ca7d77543" />
 
+<img width="1835" height="1032" alt="image" src="https://github.com/user-attachments/assets/e913ac83-bb4a-45f6-98c2-1907fce65753" />
 
+### Cannot separate strings or comments by new lines
+<img width="1831" height="1034" alt="image" src="https://github.com/user-attachments/assets/2fa82e38-a8e8-4960-b8d4-f6b42829086f" />
 
+<img width="1841" height="1042" alt="image" src="https://github.com/user-attachments/assets/a747c53d-fa8e-4e5f-b849-f7975fea048e" />
 
+<img width="1826" height="1023" alt="image" src="https://github.com/user-attachments/assets/fb7f8719-38d4-4f7f-bcf0-26dcf2e0278b" />
 
+<img width="1833" height="1027" alt="image" src="https://github.com/user-attachments/assets/40adc836-d15b-4bea-81fe-4282482d54c2" />
 
+<img width="1832" height="974" alt="image" src="https://github.com/user-attachments/assets/23e14090-6b2f-41fd-9162-e692d6dc5b3f" />
 
+### Function Declaration vs Definition
 
+<img width="811" height="1032" alt="image" src="https://github.com/user-attachments/assets/6892f4d4-b528-42a3-9635-9117f47b1975" />
 
+<img width="918" height="1691" alt="image" src="https://github.com/user-attachments/assets/c839a69e-b3f6-492d-9882-fcc8dc2256d8" />
 
+<img width="1827" height="1027" alt="image" src="https://github.com/user-attachments/assets/770e8658-04a3-44ac-a0f5-f8b6facc715a" />
 
+<img width="1838" height="1021" alt="image" src="https://github.com/user-attachments/assets/d52c68da-2de5-4e9b-845e-894273f3b80a" />
 
+<img width="900" height="263" alt="image" src="https://github.com/user-attachments/assets/15a601ac-5062-4e6b-8f79-aa7e6a00ece9" />
 
+<img width="1838" height="1035" alt="image" src="https://github.com/user-attachments/assets/67eb7b96-c1a0-4aa3-8b96-b2ea394d2170" />
 
+### Question 
 
+<img width="958" height="1279" alt="image" src="https://github.com/user-attachments/assets/9f28a8a4-db56-4ad8-8a84-796dc3fa8a4b" />
 
+<img width="822" height="382" alt="image" src="https://github.com/user-attachments/assets/daa8d1db-bc43-41e4-886a-dc10a8165f27" />
 
+<img width="944" height="1495" alt="image" src="https://github.com/user-attachments/assets/d392009c-11f6-4f53-a51b-01bd756328cb" />
 
+### C++ Pre-Processor Function
 
+<img width="1841" height="1033" alt="image" src="https://github.com/user-attachments/assets/4c89be6d-fe0a-4dae-a5f3-e4f2af028f63" />
 
+### Compiler
 
+<img width="1828" height="932" alt="image" src="https://github.com/user-attachments/assets/abd80acd-a1d1-492f-9577-73a40b06fcca" />
 
 
 
