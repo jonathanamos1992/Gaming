@@ -59,15 +59,34 @@ Making 3D games after this would be cool so maybe we'll look into that in the fu
 
 <img width="1839" height="1032" alt="image" src="https://github.com/user-attachments/assets/fa982d9b-0a40-4f91-9308-772b579ed0ca" />
 
+### References
 
+https://www.learncpp.com
+https://en.cppreference.com/w/
+http://www.cplusplus.com/doc/tutorial/
 
+### C++ is a programminng language that focuses on run speed and functionality.
+-Compiled language
+-Mid-level programming language
 
+High level = Python
+Low level = Assembly
 
+<img width="1847" height="1031" alt="image" src="https://github.com/user-attachments/assets/fe543d14-1d55-41d9-a5cc-604989495928" />
 
+<img width="1822" height="1029" alt="image" src="https://github.com/user-attachments/assets/860f86ae-d044-4ec4-a742-1aecba867244" />
 
+<img width="1835" height="1032" alt="image" src="https://github.com/user-attachments/assets/5d4253ed-49d6-4e33-9902-d53a696941b7" />
 
+<img width="877" height="776" alt="image" src="https://github.com/user-attachments/assets/3df0e94b-85e6-40d8-b47b-7bac92a15c4e" />
 
+<img width="861" height="344" alt="image" src="https://github.com/user-attachments/assets/4dfc060c-3e97-40ab-8af8-631d0b293d16" />
 
+### First Program "Hello World!"
+
+<img width="1840" height="1042" alt="image" src="https://github.com/user-attachments/assets/55e9d875-379d-48f6-8064-e0a1cd9a3e1a" />
+
+<img width="1822" height="983" alt="image" src="https://github.com/user-attachments/assets/4cde491a-c5e1-422e-98e8-c04e7f76decd" />
 
 
 
