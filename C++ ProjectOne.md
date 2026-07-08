@@ -149,7 +149,9 @@ Low level = Assembly
 
 <img width="1841" height="1026" alt="image" src="https://github.com/user-attachments/assets/d3ab24c3-1d9e-45fd-a332-c160a922932d" />
 
+<img width="1839" height="1028" alt="image" src="https://github.com/user-attachments/assets/48a09ccf-50cf-4cc2-930d-3711fab2d9b5" />
 
+<img width="1833" height="1028" alt="image" src="https://github.com/user-attachments/assets/5231391a-48f2-4034-b3fd-c5cde045280e" />
 
 
 
