@@ -129,6 +129,10 @@ Low level = Assembly
 
 <img width="900" height="263" alt="image" src="https://github.com/user-attachments/assets/15a601ac-5062-4e6b-8f79-aa7e6a00ece9" />
 
+### Pre-Processor, Compiler and Linker
+
+<img width="877" height="248" alt="image" src="https://github.com/user-attachments/assets/90084e87-3195-4444-836b-77520dd10782" />
+
 <img width="1838" height="1035" alt="image" src="https://github.com/user-attachments/assets/67eb7b96-c1a0-4aa3-8b96-b2ea394d2170" />
 
 ### Question 
@@ -153,13 +157,23 @@ Low level = Assembly
 
 <img width="1833" height="1028" alt="image" src="https://github.com/user-attachments/assets/5231391a-48f2-4034-b3fd-c5cde045280e" />
 
+<img width="1832" height="1030" alt="image" src="https://github.com/user-attachments/assets/c6b3e266-bae4-4cd7-8e81-6b0245fabebc" />
 
+### Separation of .cpp and .h files
 
+<img width="1839" height="1026" alt="image" src="https://github.com/user-attachments/assets/dd7b96ad-1c94-4291-8885-f5c31aaba9c1" />
 
+<img width="1833" height="1024" alt="image" src="https://github.com/user-attachments/assets/0a8427c7-dfd1-48c4-99b5-b9ebf07ae1e5" />
 
+<img width="1846" height="1030" alt="image" src="https://github.com/user-attachments/assets/a873df9f-ba6e-4b95-8561-f9614c7a9892" />
 
+<img width="1837" height="1038" alt="image" src="https://github.com/user-attachments/assets/520102d8-2eee-42b3-8d59-d603bf482cd6" />
 
+<img width="1834" height="962" alt="image" src="https://github.com/user-attachments/assets/11767d74-3a75-4e9a-9a65-b12698fd05b3" />
 
+<img width="894" height="2050" alt="image" src="https://github.com/user-attachments/assets/0bb43d71-7ef1-4e05-900e-3c3eb9f91eed" />
+
+<img width="1836" height="1041" alt="image" src="https://github.com/user-attachments/assets/3b605e94-2e26-4fac-b777-d9b29f8abd0a" />
 
 
 
