@@ -177,9 +177,16 @@ Low level = Assembly
 
 <img width="1844" height="982" alt="image" src="https://github.com/user-attachments/assets/d5b507e2-2371-41f8-b197-02319dcd9ea6" />
 
+<img width="1180" height="667" alt="image" src="https://github.com/user-attachments/assets/4b1d1a5a-ac31-4080-b198-02cac0508441" />
 
+<img width="1180" height="661" alt="image" src="https://github.com/user-attachments/assets/5a02e836-c53d-46cd-ade5-1e82157b37cb" />
 
+<img width="1176" height="674" alt="image" src="https://github.com/user-attachments/assets/f85b29c6-1366-49c3-9453-0faae553f25a" />
 
+### C++ Classes
+
+<img width="1176" height="667" alt="image" src="https://github.com/user-attachments/assets/5038eb56-b355-4a33-8cb0-119ac1d8d672" />
+<img width="907" height="168" alt="image" src="https://github.com/user-attachments/assets/e60bdf26-30c8-4d33-bd64-d017dcc8c249" />
 
 
 
