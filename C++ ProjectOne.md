@@ -184,10 +184,14 @@ Low level = Assembly
 <img width="1176" height="674" alt="image" src="https://github.com/user-attachments/assets/f85b29c6-1366-49c3-9453-0faae553f25a" />
 
 ### C++ Classes
+#### Remember semi-colon at the end
 
 <img width="1176" height="667" alt="image" src="https://github.com/user-attachments/assets/5038eb56-b355-4a33-8cb0-119ac1d8d672" />
 <img width="907" height="168" alt="image" src="https://github.com/user-attachments/assets/e60bdf26-30c8-4d33-bd64-d017dcc8c249" />
 
+### Class Constructors
+
+<img width="1176" height="653" alt="image" src="https://github.com/user-attachments/assets/1fc2d96d-df2c-4096-8bce-2d55a44becac" />
 
 
 
