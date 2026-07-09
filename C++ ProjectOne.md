@@ -193,23 +193,52 @@ Low level = Assembly
 
 <img width="1176" height="653" alt="image" src="https://github.com/user-attachments/assets/1fc2d96d-df2c-4096-8bce-2d55a44becac" />
 
+<img width="1177" height="602" alt="image" src="https://github.com/user-attachments/assets/e9028f15-5a1d-4e7c-bfad-2b611845e318" />
+
+### Class Destructors
+
+<img width="1000" height="323" alt="image" src="https://github.com/user-attachments/assets/8a00d890-76cc-493e-994a-d4b70a7b0e06" />
+
+<img width="1180" height="593" alt="image" src="https://github.com/user-attachments/assets/f3e2ea11-4eaa-43d6-8d38-d23c379aa11e" />
+
+<img width="794" height="779" alt="image" src="https://github.com/user-attachments/assets/1e2c8da7-8311-4b04-96de-39fed152f65c" />
+
+<img width="1172" height="655" alt="image" src="https://github.com/user-attachments/assets/3ef510dc-8e37-48f2-869c-b79a19e508cb" />
+
+### Live Demo
+
+<img width="1057" height="436" alt="image" src="https://github.com/user-attachments/assets/6776ce87-e869-4300-b6ab-dcbd88d80713" />
+
+<img width="1349" height="554" alt="image" src="https://github.com/user-attachments/assets/3a9f6bff-8594-412d-b9ee-9235ef62723b" />
+
+<img width="1352" height="564" alt="image" src="https://github.com/user-attachments/assets/83cbeac2-f29f-4103-85aa-2d46f88a3bab" />
+
+### "Including a library and naming things are two different things"
+<img width="820" height="150" alt="image" src="https://github.com/user-attachments/assets/300c5327-e844-4bdc-aa75-589514062a81" />
+
+<img width="1023" height="447" alt="image" src="https://github.com/user-attachments/assets/147868a5-2fd6-43ed-aa3f-25d4a8de1bdb" />
 
 
+### Vector
+
+<img width="1065" height="264" alt="image" src="https://github.com/user-attachments/assets/ae973b61-dbaf-4a0d-919b-e65492256e42" />
+
+<img width="921" height="1104" alt="image" src="https://github.com/user-attachments/assets/653f5d71-ac42-4d6c-a2f0-e9b3d2ab753d" />
+
+<img width="901" height="594" alt="image" src="https://github.com/user-attachments/assets/d6c44885-f710-45d1-bc98-bca4ad2025c7" />
+
+<img width="1364" height="556" alt="image" src="https://github.com/user-attachments/assets/bfb6d1e9-58e9-4f8f-9899-e7e97ab96963" />
+
+### For loop
+
+<img width="1187" height="520" alt="image" src="https://github.com/user-attachments/assets/736ef810-1b14-4be2-84fd-db06637d6a6c" />
 
 
+### Signed and Unsigned Integers for Vectors
 
+<img width="1187" height="576" alt="image" src="https://github.com/user-attachments/assets/32f5dc96-1a06-426a-9f62-a685067a09ae" />
 
-
-
-
-
-
-
-
-
-
-
-
+<img width="856" height="200" alt="image" src="https://github.com/user-attachments/assets/a3886792-dcd3-4bb1-963d-94f2bbd1d227" />
 
 
 
