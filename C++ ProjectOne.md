@@ -240,13 +240,19 @@ Low level = Assembly
 
 <img width="856" height="200" alt="image" src="https://github.com/user-attachments/assets/a3886792-dcd3-4bb1-963d-94f2bbd1d227" />
 
+### Range-Based For Loop
 
+<img width="1353" height="495" alt="image" src="https://github.com/user-attachments/assets/a2adcef0-7321-4848-8d71-ca359bbbab08" />
 
+<img width="918" height="288" alt="image" src="https://github.com/user-attachments/assets/80af3426-8d1f-4be6-a237-f87f8a5133fd" />
 
+### includes floats and adding "auto" will keep whatever type
 
+<img width="1191" height="505" alt="image" src="https://github.com/user-attachments/assets/8a47278c-b763-4b34-865e-7ffeabb330a6" />
 
+### Making A Class
 
-
+<img width="1054" height="200" alt="image" src="https://github.com/user-attachments/assets/a6bbda46-af6d-4c54-b6ed-b0e9c5f3103e" />
 
 
 
