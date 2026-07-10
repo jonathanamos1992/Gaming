@@ -254,6 +254,16 @@ Low level = Assembly
 
 <img width="1054" height="200" alt="image" src="https://github.com/user-attachments/assets/a6bbda46-af6d-4c54-b6ed-b0e9c5f3103e" />
 
+Created our private variables first. Everything that is not under Public is by default Private.
+
+<img width="1700" height="639" alt="image" src="https://github.com/user-attachments/assets/74e40ee1-77df-4d0e-b3f6-2a430bcc144c" />
+
+Started off with a default constructor
+
+<img width="1700" height="630" alt="image" src="https://github.com/user-attachments/assets/6b930c61-5925-479e-9030-f4c42668dcc3" />
+
+Followed up with an initializer list
+<img width="1708" height="621" alt="image" src="https://github.com/user-attachments/assets/6098d880-aa8c-4356-b9e7-1eb56042834d" />
 
 
 
