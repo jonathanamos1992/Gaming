@@ -265,10 +265,17 @@ Started off with a default constructor
 Followed up with an initializer list
 <img width="1708" height="621" alt="image" src="https://github.com/user-attachments/assets/6098d880-aa8c-4356-b9e7-1eb56042834d" />
 
+### Switched over to CodeLite
 
+#### Made a default constructor
 
+<img width="1128" height="1163" alt="image" src="https://github.com/user-attachments/assets/e77923ab-26c9-454c-aee0-32ae681e9c9e" />
 
+#### Better Constructor
 
+<img width="1133" height="1172" alt="image" src="https://github.com/user-attachments/assets/2603b56d-3f89-4955-a6dc-e5ca0b0456b6" />
+
+<img width="934" height="1394" alt="image" src="https://github.com/user-attachments/assets/79a111e7-24ec-414e-90fe-53c5152a98fc" />
 
 
 
