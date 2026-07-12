@@ -319,11 +319,19 @@ Had error where I used "int" as part of the function where strings were meant to
 
 <img width="2241" height="949" alt="image" src="https://github.com/user-attachments/assets/f837262d-79bf-4a24-bc71-fd9408d7ac72" />
 
+### Const (Const Correctness)
 
+Any function that is not changing the internals of the class, declare it as const
 
+<img width="871" height="650" alt="image" src="https://github.com/user-attachments/assets/18370d1d-5be4-4808-b24c-4921945076ef" />
 
+<img width="912" height="598" alt="image" src="https://github.com/user-attachments/assets/d3fff533-a454-41ad-ada8-71518eb4e2ab" />
 
+<img width="916" height="872" alt="image" src="https://github.com/user-attachments/assets/e740b245-e945-4c91-a48b-f0327818c357" />
 
+<img width="1017" height="724" alt="image" src="https://github.com/user-attachments/assets/0cd63ada-2f7a-481d-9ed8-4f01d11676ea" />
+
+<img width="945" height="203" alt="image" src="https://github.com/user-attachments/assets/e78c58a3-0b99-465f-bb51-6b2381f0e6d8" />
 
 
 
