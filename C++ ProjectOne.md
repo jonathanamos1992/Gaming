@@ -275,21 +275,49 @@ Followed up with an initializer list
 
 <img width="1133" height="1172" alt="image" src="https://github.com/user-attachments/assets/2603b56d-3f89-4955-a6dc-e5ca0b0456b6" />
 
+<img width="1137" height="1165" alt="image" src="https://github.com/user-attachments/assets/1a0ddbfa-1784-429b-b351-9bcf1f35dd97" />
+
 <img width="934" height="1394" alt="image" src="https://github.com/user-attachments/assets/79a111e7-24ec-414e-90fe-53c5152a98fc" />
 
+<img width="924" height="862" alt="image" src="https://github.com/user-attachments/assets/c2137000-f746-4c42-bc1e-2a7e7256a326" />
 
+<img width="2285" height="1071" alt="image" src="https://github.com/user-attachments/assets/70d96c6f-8e30-4a58-b431-7d44acdbd554" />
 
+<img width="879" height="1415" alt="image" src="https://github.com/user-attachments/assets/9d937ef4-d2bb-478a-a780-ebe5b3f04cbb" />
 
+### So now we have private member variables as well as public functions to access them.
 
+### Now we make some students
 
+Stduent s1 will recieve default constructors
 
+student s2 will get values
+<img width="809" height="259" alt="image" src="https://github.com/user-attachments/assets/723dce80-b4ac-4be8-8453-527db91aa7c7" />
 
+<img width="1126" height="1104" alt="image" src="https://github.com/user-attachments/assets/6fdee7aa-2197-42ff-bb1e-1a9a1ae3b277" />
 
+test code in chunks
 
+Had error where I used "int" as part of the function where strings were meant to be returned.
 
+<img width="1145" height="1377" alt="image" src="https://github.com/user-attachments/assets/2c4967e9-35c4-46d0-a250-93801a089f0f" />
 
+<img width="1134" height="980" alt="image" src="https://github.com/user-attachments/assets/f7ee8f31-f219-4a9b-a315-2def20352306" />
 
+<img width="895" height="841" alt="image" src="https://github.com/user-attachments/assets/1a29ebcd-5fdd-4bbb-8cbb-ae387cce6edb" />
 
+### With the Student class created, now we can create the Objects or instances of the class.
+
+<img width="910" height="940" alt="image" src="https://github.com/user-attachments/assets/f1fdbfcf-7c99-446b-bd47-442069fd0b5d" />
+
+<img width="3437" height="1001" alt="image" src="https://github.com/user-attachments/assets/9d3d5186-fc62-4874-98cf-f6dcb8d04d3c" />
+
+### Void Function
+### Notice he puts it with the other public functions in the Student class
+
+<img width="886" height="876" alt="image" src="https://github.com/user-attachments/assets/cd4cd9d5-67e4-4f61-8780-0b018d0bac1f" />
+
+<img width="2241" height="949" alt="image" src="https://github.com/user-attachments/assets/f837262d-79bf-4a24-bc71-fd9408d7ac72" />
 
 
 
