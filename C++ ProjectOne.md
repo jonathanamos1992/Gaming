@@ -333,15 +333,26 @@ Any function that is not changing the internals of the class, declare it as cons
 
 <img width="945" height="203" alt="image" src="https://github.com/user-attachments/assets/e78c58a3-0b99-465f-bb51-6b2381f0e6d8" />
 
+### Created another class called Course 
+#### When we initialize it we are passing strings that has a reference (&) to a string and since we don't want that value to change, we are making it a constant.
+
+<img width="1122" height="1093" alt="image" src="https://github.com/user-attachments/assets/19554a9c-fb4c-4f47-a4ea-9aa249e33efa" />
 
 
+<img width="894" height="353" alt="image" src="https://github.com/user-attachments/assets/872083a8-de0a-41f0-909e-287ef4aeaa00" />
 
+<img width="886" height="207" alt="image" src="https://github.com/user-attachments/assets/e3c3fd42-822d-4f06-a16a-6a3552dfed49" />
 
+Const can appear in 3 different places:
+Beginning of a function
+End of a function
+Beginning of a variable
 
+### Creating a Course class in the main function
 
+<img width="918" height="220" alt="image" src="https://github.com/user-attachments/assets/274d7717-acfe-42c0-8e56-103f47c50ff8" />
 
-
-
+<img width="2289" height="1287" alt="image" src="https://github.com/user-attachments/assets/b9d1794f-cb1f-484d-afea-8dbf5f52baa6" />
 
 
 
