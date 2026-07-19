@@ -147,6 +147,9 @@ Low level = Assembly
 
 <img width="1841" height="1033" alt="image" src="https://github.com/user-attachments/assets/4c89be6d-fe0a-4dae-a5f3-e4f2af028f63" />
 
+![Uploading image.png…]()
+
+
 ### Compiler
 
 <img width="1828" height="932" alt="image" src="https://github.com/user-attachments/assets/abd80acd-a1d1-492f-9577-73a40b06fcca" />
